@@ -395,13 +395,14 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   var timer=null;
   function start(){for(var k=0;k<3;k++)add();if(!still)timer=setInterval(add,3200);}
   var note=document.querySelector('.feed-note');
-  var DATA='https://raw.githubusercontent.com/romulusroma/bastionsecops-website/main/data/threats.json';
+  var DATA='https://raw.githubusercontent.com/romulusroma/bastionsecops-website/main/data/threats.json?v='+Math.floor(Date.now()/600000);
   fetch(DATA,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
     var rows=(d.items||[]).filter(function(it){return CC[it.cc];});
     if(rows.length<3)throw 0;
     events=rows.slice(0,15).map(function(it,n){
       var c=CC[it.cc],smp=(it.samples||[])[0]||{ip:'',service:''};
-      return [it.reports.toLocaleString('en-US')+' attacks',it.cc,c[2],[c[0],c[1]],(smp.ip?smp.ip+' &rarr; '+smp.service:''),'from '+it.ips.toLocaleString('en-US')+' IPs','#'+(n+1),it.samples||[]];
+      var rep=it.reports||it.attacks||0,ips=it.ips||0;
+      return [rep.toLocaleString('en-US')+' attacks',it.cc,c[2],[c[0],c[1]],(smp.ip?smp.ip+' &rarr; '+smp.service:''),ips?('from '+ips.toLocaleString('en-US')+' IPs'):'reported to SANS','#'+(n+1),it.samples||[]];
     });
     var upd=new Date(d.updated);
     note.innerHTML='<span class="livetag">LIVE</span> Last 24 h &middot; data: <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS ISC</a> &middot; IP location: <a href="https://db-ip.com" target="_blank" rel="noopener">DB-IP</a> &middot; updated '+upd.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit'})+' ET';
