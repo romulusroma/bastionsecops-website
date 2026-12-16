@@ -102,7 +102,7 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
       <div class="bar"><span class="live"><i></i>SOC ONLINE</span><span>Eastern Time <span id="clock">--:--:--</span></span></div>
       <div class="radar" id="radar" aria-hidden="true"><div class="sweep"></div><img src="assets/shield.png" width="140" height="118" alt=""></div>
       <ul class="feed" id="feed" aria-live="off"></ul>
-      <p class="feed-note">Example detections, shown to illustrate how the SOC works.</p>
+      <p class="feed-note">Example detections, shown to illustrate how the SOC works. Radar: direction of the attack origin, north at the top.</p>
     </div>
   </div>
 </section>
@@ -150,6 +150,10 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 .feed{list-style:none;margin:0;padding:0;font-family:ui-monospace,Consolas,monospace;font-size:13px;min-height:110px}
 .feed li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:6px 0;border-top:1px solid #12305a;color:var(--soft);animation:rise .5s ease-out}
 .feed b{font-weight:600;color:#ff8a95}.feed em{font-style:normal;color:#7dffb0}
+.feed small{display:block;margin-top:3px;font-size:12px;color:#8fa6c8}
+.feed .cc{display:inline-block;min-width:24px;margin-right:6px;padding:0 4px;border:1px solid #ff6b78;border-radius:4px;color:#ff8a95;text-align:center;font-weight:600}
+.feed .to{color:#5cc8ff}
+.blab{position:absolute;margin:8px 0 0 8px;font:600 11px ui-monospace,Consolas,monospace;color:#ffb3ba;text-shadow:0 0 6px #000;animation:blip 2.8s ease-out forwards;pointer-events:none}
 @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .feed-note{margin:8px 0 0;font-size:12.5px;color:#7f93b4}
 @media(prefers-reduced-motion:reduce){.sweep,.live i,.blip,.feed li{animation:none}}
@@ -324,31 +328,37 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   function tick(){clock.textContent=fmt.format(new Date());}
   tick();setInterval(tick,1000);
   var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // [detection, origin code, origin, bearing from the US East Coast in degrees (0 = north), target, action]
   var events=[
-    ['Impossible-travel sign-in','session revoked'],
-    ['Password spray on Entra ID','sources blocked'],
-    ['Malicious link clicked','URL blocked, mailbox cleaned'],
-    ['Ransomware behavior on endpoint','device isolated'],
-    ['RDP brute force from overseas','IP blocked at firewall'],
-    ['New admin role assigned','verified with owner'],
-    ['MFA fatigue push attempts','account locked, user called'],
-    ['Inbox forwarding rule to outside','rule removed']
+    ['Password spray','RU','Russia',30,'Microsoft 365 sign-in','sources blocked'],
+    ['Impossible-travel sign-in','BR','Brazil',160,'Entra ID user account','session revoked'],
+    ['Malicious link clicked','NL','Netherlands (VPS)',50,'Exchange Online mailbox','URL blocked, mailbox cleaned'],
+    ['Ransomware behavior','CN','China',345,'File server','device isolated'],
+    ['RDP brute force','VN','Vietnam',350,'Office firewall','IP blocked'],
+    ['New admin role assigned','US','United States',255,'Entra ID roles','verified with owner'],
+    ['MFA fatigue push attempts','NG','Nigeria',105,'Authenticator app','account locked, user called'],
+    ['Inbox forwarding to outside','US','United States',230,'Exchange Online','rule removed'],
+    ['Port scan','IN','India',20,'Public IP range','blocked at firewall'],
+    ['Phishing kit login page','DE','Germany',55,'Microsoft 365 sign-in','domain reported, users warned']
   ];
   var feed=document.getElementById('feed'),radar=document.getElementById('radar'),i=0;
   function add(){
     var e=events[i++%events.length];
     var li=document.createElement('li');
     var t=fmt.format(new Date()).slice(0,5);
-    li.innerHTML='<span>'+t+'</span><span><b>'+e[0]+'</b> &rarr; <em>'+e[1]+'</em></span>';
+    li.innerHTML='<span>'+t+'</span><span><b>'+e[0]+'</b> &rarr; <em>'+e[5]+'</em><small><span class="cc">'+e[1]+'</span>'+e[2]+' <span class="to">&rarr;</span> '+e[4]+'</small></span>';
     feed.insertBefore(li,feed.firstChild);
-    while(feed.children.length>4)feed.removeChild(feed.lastChild);
+    while(feed.children.length>3)feed.removeChild(feed.lastChild);
     if(still)return;
-    var a=Math.random()*Math.PI*2,r=22+Math.random()*24;
+    var ang=(e[3]-90)*Math.PI/180,r=30+Math.random()*14;
+    var x=50+Math.cos(ang)*r,y=50+Math.sin(ang)*r;
     var b=document.createElement('span');b.className='blip';
-    b.style.left=(50+Math.cos(a)*r)+'%';b.style.top=(50+Math.sin(a)*r)+'%';
-    radar.appendChild(b);
-    setTimeout(function(){b.className='blip ok';},1200);
-    setTimeout(function(){b.remove();},2600);
+    b.style.left=x+'%';b.style.top=y+'%';
+    var l=document.createElement('span');l.className='blab';l.textContent=e[1];
+    l.style.left=x+'%';l.style.top=y+'%';
+    radar.appendChild(b);radar.appendChild(l);
+    setTimeout(function(){b.className='blip ok';},1400);
+    setTimeout(function(){b.remove();l.remove();},2900);
   }
   for(var k=0;k<3;k++)add();
   if(!still)setInterval(add,3200);
