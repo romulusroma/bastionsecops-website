@@ -49,7 +49,7 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
     <nav aria-label="Main">
       <a href="#services">Services</a>
       <a href="#approach">Approach</a>
-      <a href="#about">About</a>
+      <a href="#soc">24/7 SOC</a>
       <a class="cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -158,25 +158,58 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 </section>
 
 <style>
-#about{background:var(--deep)}
-.founder{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;margin-top:24px}
-.mono{flex:none;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:var(--panel);border:2px solid var(--silver);font-family:Michroma,sans-serif;font-size:26px;color:var(--silver)}
-.founder > div:not(.mono){flex:1 1 320px}
-.founder h3{font-size:24px}
-.founder .role{color:var(--blue);margin:4px 0 12px;font-weight:600}
-.founder p{color:var(--soft);margin:0 0 10px;max-width:68ch}
+#soc{background:var(--deep);position:relative;overflow:hidden}
+#soc .two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:880px){#soc .two{grid-template-columns:minmax(0,1fr)}}
+.eyebrow{font-family:Saira,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-size:14px;font-weight:600;margin:0 0 8px}
+.soc-title{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.soc-title .big{font-family:Michroma,Saira,sans-serif;font-size:clamp(44px,7vw,76px);line-height:1;color:var(--ink);text-shadow:0 0 28px rgba(42,176,255,.45)}
+.soc-title .big b{color:var(--blue);font-weight:400}
+.soc-title .word{font-family:Saira,sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);color:var(--silver)}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+@media(max-width:620px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.flow h3{font-size:18px;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.flow h3 span{font-family:Michroma,sans-serif;font-size:12px;color:var(--blue)}
+.flow p{margin:0;color:var(--soft);font-size:15px}
+.console{background:linear-gradient(180deg,#081631,#050c1c);border:1px solid #1b3a6a;border-radius:18px;padding:18px;box-shadow:0 0 0 1px rgba(42,176,255,.08),0 20px 60px rgba(0,0,0,.45),0 0 60px rgba(42,176,255,.12)}
+.console .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;font-family:Saira,sans-serif;font-size:14px;color:var(--soft);flex-wrap:wrap}
+.live{display:flex;align-items:center;gap:8px;color:#7dffb0;font-weight:600;letter-spacing:.08em}
+.live i{width:10px;height:10px;border-radius:50%;background:#2bff88;box-shadow:0 0 0 0 rgba(43,255,136,.7);animation:beat 1.6s infinite}
+@keyframes beat{0%{box-shadow:0 0 0 0 rgba(43,255,136,.7)}70%{box-shadow:0 0 0 12px rgba(43,255,136,0)}100%{box-shadow:0 0 0 0 rgba(43,255,136,0)}}
+#clock{font-variant-numeric:tabular-nums;color:var(--ink)}
+.radar{position:relative;width:min(100%,340px);aspect-ratio:1;margin:18px auto 14px;border-radius:50%;background:radial-gradient(circle,#0b2550 0%,#071733 55%,#050f24 100%);border:1px solid #1f4c8a;overflow:hidden}
+.radar::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 33px,rgba(92,200,255,.16) 33px 34px),linear-gradient(transparent calc(50% - .5px),rgba(92,200,255,.16) calc(50% - .5px) calc(50% + .5px),transparent 0),linear-gradient(90deg,transparent calc(50% - .5px),rgba(92,200,255,.16) calc(50% - .5px) calc(50% + .5px),transparent 0)}
+.sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(42,176,255,0) 0deg,rgba(42,176,255,0) 290deg,rgba(42,176,255,.55) 360deg);animation:spin 4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.radar img{position:absolute;left:50%;top:50%;width:42%;height:auto;transform:translate(-50%,-50%);filter:drop-shadow(0 0 18px rgba(42,176,255,.55))}
+.blip{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#ff4b5c;box-shadow:0 0 10px #ff4b5c;animation:blip 2.4s ease-out forwards}
+.blip.ok{background:#2bff88;box-shadow:0 0 10px #2bff88}
+@keyframes blip{0%{transform:scale(.2);opacity:0}15%{transform:scale(1.4);opacity:1}100%{transform:scale(1);opacity:0}}
+.feed{list-style:none;margin:0;padding:0;font-family:ui-monospace,Consolas,monospace;font-size:13px;min-height:110px}
+.feed li{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:6px 0;border-top:1px solid #12305a;color:var(--soft);animation:rise .5s ease-out}
+.feed b{font-weight:600;color:#ff8a95}.feed em{font-style:normal;color:#7dffb0}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.feed-note{margin:8px 0 0;font-size:12.5px;color:#7f93b4}
+@media(prefers-reduced-motion:reduce){.sweep,.live i,.blip,.feed li{animation:none}}
 </style>
-<section class="band" id="about">
-  <div class="wrap">
-    <h2>Who is on guard</h2>
-    <div class="founder">
-      <div class="mono" aria-hidden="true"><img src="assets/shield.png" width="72" height="61" alt=""></div>
-      <div>
-        <h3>Romulus Roma</h3>
-        <p class="role">Founder and CEO</p>
-        <p>Romulus has spent more than ten years in IT support and systems work, from help desk to executive support, and now builds and defends a full hybrid lab every week: Active Directory, Microsoft Entra ID, Intune, Defender and Microsoft Sentinel.</p>
-        <p>He is writing the book series <i>Become an IT Support, Systems, Cloud &amp; Security Engineer</i>, and supports clients in English and Portuguese, with conversational Spanish.</p>
+<section class="band" id="soc">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow">Security Operations Center</p>
+      <h2 class="soc-title"><span class="big">24<b>/</b>7</span> <span class="word">SOC</span></h2>
+      <p class="lead">Attackers don't keep office hours, and neither does our watch. Bastion's Security Operations Center pulls signals from your identities, devices, email, firewalls and cloud into SIEM platforms such as Microsoft Sentinel, correlates them around the clock, and escalates every critical alert to an on-call analyst, day or night, weekends and holidays included.</p>
+      <div class="flow">
+        <div><h3><span>01</span>Detect</h3><p>Detection rules run nonstop across sign-ins, endpoints, email and network logs, mapped to MITRE ATT&amp;CK.</p></div>
+        <div><h3><span>02</span>Investigate</h3><p>An analyst confirms what happened, how far it reached and what is at risk, so you never chase false alarms.</p></div>
+        <div><h3><span>03</span>Respond</h3><p>We contain the threat: disable the stolen account, isolate the device, block the attacker, then report in plain language.</p></div>
       </div>
+    </div>
+    <div class="console" aria-label="Bastion SOC console">
+      <div class="bar"><span class="live"><i></i>SOC ONLINE</span><span>Eastern Time <span id="clock">--:--:--</span></span></div>
+      <div class="radar" id="radar" aria-hidden="true"><div class="sweep"></div><img src="assets/shield.png" width="140" height="118" alt=""></div>
+      <ul class="feed" id="feed" aria-live="off"></ul>
+      <p class="feed-note">Example detections, shown to illustrate how the SOC works.</p>
     </div>
   </div>
 </section>
@@ -273,6 +306,42 @@ f.addEventListener('submit', e => {
   fs.textContent = 'Your email app should open with the message filled in. If it does not, email us at '+to+'.';
 });
 }
+
+(function(){
+  var clock=document.getElementById('clock');
+  var fmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+  function tick(){clock.textContent=fmt.format(new Date());}
+  tick();setInterval(tick,1000);
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var events=[
+    ['Impossible-travel sign-in','session revoked'],
+    ['Password spray on Entra ID','sources blocked'],
+    ['Malicious link clicked','URL blocked, mailbox cleaned'],
+    ['Ransomware behavior on endpoint','device isolated'],
+    ['RDP brute force from overseas','IP blocked at firewall'],
+    ['New admin role assigned','verified with owner'],
+    ['MFA fatigue push attempts','account locked, user called'],
+    ['Inbox forwarding rule to outside','rule removed']
+  ];
+  var feed=document.getElementById('feed'),radar=document.getElementById('radar'),i=0;
+  function add(){
+    var e=events[i++%events.length];
+    var li=document.createElement('li');
+    var t=fmt.format(new Date()).slice(0,5);
+    li.innerHTML='<span>'+t+'</span><span><b>'+e[0]+'</b> &rarr; <em>'+e[1]+'</em></span>';
+    feed.insertBefore(li,feed.firstChild);
+    while(feed.children.length>4)feed.removeChild(feed.lastChild);
+    if(still)return;
+    var a=Math.random()*Math.PI*2,r=22+Math.random()*24;
+    var b=document.createElement('span');b.className='blip';
+    b.style.left=(50+Math.cos(a)*r)+'%';b.style.top=(50+Math.sin(a)*r)+'%';
+    radar.appendChild(b);
+    setTimeout(function(){b.className='blip ok';},1200);
+    setTimeout(function(){b.remove();},2600);
+  }
+  for(var k=0;k<3;k++)add();
+  if(!still)setInterval(add,3200);
+})();
 </script>
 </body>
 </html>
