@@ -109,9 +109,9 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 </section>
 
 <style>
-.cover{background:var(--deep);border-block:1px solid var(--line);padding:16px max(5vw,16px)}
-.cover ul{max-width:1240px;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;font-family:Saira,sans-serif;font-weight:500;font-size:17px;color:var(--silver)}
-.cover li+li::before{content:"•";color:var(--blue);margin-right:28px}
+.cover{background:linear-gradient(90deg,#06132b,#0b2550 50%,#06132b);border-block:1px solid #1f4c8a;padding:26px max(5vw,16px);box-shadow:inset 0 0 40px rgba(42,176,255,.12)}
+.cover ul{max-width:1240px;margin:0 auto;padding:0;list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 34px;font-family:Saira,sans-serif;font-weight:800;font-size:clamp(18px,2.2vw,28px);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);text-shadow:0 0 18px rgba(42,176,255,.35)}
+.cover li+li::before{content:"•";color:var(--blue);margin-right:34px}
 @media(max-width:600px){.cover li+li::before{display:none}}
 </style>
 <div class="cover"><ul><li>Cloud</li><li>Firewall</li><li>Network</li><li>Endpoint</li><li>Zero Trust</li></ul></div>
