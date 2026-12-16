@@ -179,7 +179,9 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 </section>
 
 <style>
-#services .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px;margin-top:32px}
+#services .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+@media(max-width:1000px){#services .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#services .grid{grid-template-columns:minmax(0,1fr)}}
 .svc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
 .svc svg{width:44px;height:44px;margin-bottom:12px}
 .svc h3{font-size:20px;margin-bottom:8px}
@@ -286,6 +288,8 @@ const ico = {
   cld:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><path d="M13 34a9 9 0 1 1 3-17 11 11 0 0 1 21 4 7 7 0 0 1-1 13Z"/><rect x="19" y="24" width="10" height="8" rx="1.5"/><path d="M21 24v-3a3 3 0 0 1 6 0v3"/></svg>',
   fw:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><rect x="5" y="9" width="38" height="30" rx="2"/><path d="M5 19h38M5 29h38M17 9v10M31 19v10M17 29v10"/></svg>',
   zt:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="21" width="24" height="19" rx="3"/><path d="M17 21v-5a7 7 0 0 1 14 0v5"/><path d="M24 28v5"/></svg>',
+  ai:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><rect x="12" y="12" width="24" height="24" rx="4"/><path d="M18 30l4-12 4 12M19.5 26h5M30 18v12" stroke-linecap="round"/><path d="M18 6v6M24 6v6M30 6v6M18 36v6M24 36v6M30 36v6M6 18h6M6 24h6M6 30h6M36 18h6M36 24h6M36 30h6" stroke-linecap="round"/></svg>',
+  ir:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 43 39H5Z"/><path d="M24 18v10"/><circle cx="24" cy="33" r="1.2" fill="#5cc8ff"/></svg>',
   more:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="18"/><path d="M24 16v16M16 24h16"/></svg>',
   trn:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><path d="M24 4l16 6v12c0 10-7 17-16 22C15 39 8 32 8 22V10Z"/><path d="M17 24l5 5 9-10" stroke-linecap="round"/></svg>'
 };
@@ -299,7 +303,9 @@ const svcs = [
   ['cld','Cloud and Microsoft 365 security','Hardening for Microsoft 365, Entra ID and Azure: secure defaults, logging, admin roles and data protection.'],
   ['fw','Firewall and network security','Firewall rules, segmentation, VPN and remote access reviewed and tightened, so attackers can\'t move freely inside.'],
   ['zt','Zero Trust','Every sign-in and device is verified before access: Conditional Access, device compliance and least privilege.'],
-  ['more','Something else?','Incident help, security reviews or a project of your own. Tell us what you need and we will tell you honestly if we can help.']
+  ['ai','AI security','Safe use of AI at work: Microsoft Copilot readiness, oversharing and data-label checks, an AI use policy, and defenses against AI-written phishing and voice deepfakes.'],
+  ['ir','Incident response','Hit by ransomware or a hacked mailbox? We contain it, find out how far it reached, recover your systems and write the report your insurer will ask for.'],
+  ['more','Something else?','Security reviews, a one-off project or a question of your own. Tell us what you need and we will tell you honestly if we can help.']
 ];
 document.getElementById('svcGrid').innerHTML = svcs.map(s => '<article class="svc">'+ico[s[0]]+'<h3>'+s[1]+'</h3><p>'+s[2]+'</p></article>').join('');
 
