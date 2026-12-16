@@ -191,7 +191,7 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 </style>
 <section class="band" id="services">
   <div class="wrap">
-    <h2>Every layer covered, one security team</h2>
+    <h2>Information security, every layer covered</h2>
     <p class="lead">Each service stands on its own, and together they close the gaps attackers use most: stolen passwords, unpatched devices and backups nobody tested.</p>
     <div class="grid" id="svcGrid"></div>
   </div>
@@ -292,6 +292,10 @@ const ico = {
   zt:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="21" width="24" height="19" rx="3"/><path d="M17 21v-5a7 7 0 0 1 14 0v5"/><path d="M24 28v5"/></svg>',
   ai:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><rect x="12" y="12" width="24" height="24" rx="4"/><path d="M18 30l4-12 4 12M19.5 26h5M30 18v12" stroke-linecap="round"/><path d="M18 6v6M24 6v6M30 6v6M18 36v6M24 36v6M30 36v6M6 18h6M6 24h6M6 30h6M36 18h6M36 24h6M36 30h6" stroke-linecap="round"/></svg>',
   ir:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 43 39H5Z"/><path d="M24 18v10"/><circle cx="24" cy="33" r="1.2" fill="#5cc8ff"/></svg>',
+  grc:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><path d="M12 5h18l8 8v30H12Z"/><path d="M30 5v8h8"/><path d="M18 22h14M18 29h14M18 36h9" stroke-linecap="round"/></svg>',
+  sa:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="20" r="13"/><path d="M18 20l4 4 8-8"/><path d="M16 31l-4 13 12-6 12 6-4-13"/></svg>',
+  mail:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><rect x="5" y="11" width="30" height="22" rx="2"/><path d="M5 13l15 11 15-11"/><path d="M36 24l8 3v6c0 5-3.5 8-8 9.5-4.5-1.5-8-4.5-8-9.5v-6Z" fill="#071733"/></svg>',
+  vciso:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="14" r="7"/><path d="M10 42c1-9 7-14 14-14s13 5 14 14"/><path d="M24 28l-3 6 3 8 3-8Z"/></svg>',
   more:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="18"/><path d="M24 16v16M16 24h16"/></svg>',
   trn:'<svg viewBox="0 0 48 48" fill="none" stroke="#5cc8ff" stroke-width="2.4" stroke-linejoin="round"><path d="M24 4l16 6v12c0 10-7 17-16 22C15 39 8 32 8 22V10Z"/><path d="M17 24l5 5 9-10" stroke-linecap="round"/></svg>'
 };
@@ -300,7 +304,11 @@ const svcs = [
   ['edr','Endpoint detection and response','Microsoft Defender on every laptop and server, with alerts triaged by a person who checks the evidence before acting.'],
   ['vul','Vulnerability management','Monthly patch reviews, end-of-support tracking and secure configuration baselines, with a clear list of what to fix first.'],
   ['bak','Backup and recovery','Backups that are tested by restoring them, including domain controllers, plus a written plan for the day something breaks.'],
-  ['trn','Security training and compliance','Short, practical training for staff on phishing and passwords, and documentation that helps you answer audits and insurance questionnaires.'],
+  ['trn','Security awareness training','Short, practical training for staff on phishing, passwords, MFA prompts and AI scams, with simulated phishing to measure progress.'],
+  ['grc','GRC: governance, risk and compliance','Security policies, a risk register and a roadmap mapped to NIST CSF 2.0 and CIS Controls, plus help with audits, vendor risk and cyber-insurance questionnaires.'],
+  ['sa','Security assurance','Independent proof that your controls work: configuration reviews, control testing, tabletop exercises and audit-ready evidence.'],
+  ['mail','Email security','Phishing and spoofing defense: SPF, DKIM and DMARC, safe links and attachments, and impersonation protection for executives.'],
+  ['vciso','Virtual CISO','Security leadership without a full-time hire: priorities, budget, board updates and a plan your team can follow.'],
   ['soc','24/7 SOC monitoring','Around-the-clock detection across your SIEM, with critical alerts escalated to an on-call analyst, day or night.'],
   ['cld','Cloud and Microsoft 365 security','Hardening for Microsoft 365, Entra ID and Azure: secure defaults, logging, admin roles and data protection.'],
   ['fw','Firewall and network security','Firewall rules, segmentation, VPN and remote access reviewed and tightened, so attackers can\'t move freely inside.'],
