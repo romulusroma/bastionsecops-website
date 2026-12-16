@@ -216,11 +216,11 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 
 <style>
 #contact .two{align-items:stretch}
-form{display:grid;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
-label{display:grid;gap:6px;font-weight:600;font-size:15px}
-input,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;min-height:48px}
-textarea{min-height:120px;resize:vertical}
-button{font:600 16px Inter,sans-serif;min-height:48px;border-radius:10px;border:0;background:var(--blue);color:#021023;cursor:pointer}
+.req{display:grid;gap:16px;align-content:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+.req h3{font-size:22px;margin:0}
+.next{margin:0;padding-left:22px;color:var(--soft);display:grid;gap:10px}
+.next b{color:var(--ink);font-weight:600}
+.btn.big{display:flex;justify-content:center;font-size:17px;min-height:54px;align-items:center;text-align:center}
 .note{color:var(--soft);font-size:14px;margin:0}
 .addr{font-family:Saira,sans-serif;font-size:22px;color:var(--ink);margin:18px 0 6px}
 </style>
@@ -231,14 +231,16 @@ button{font:600 16px Inter,sans-serif;min-height:48px;border-radius:10px;border:
       <p class="lead">Tell us about your business. We will review your sign-ins, devices, backups and Microsoft settings, then send a plain-language report with what to fix first.</p>
       <p class="addr" id="addr">contact@bastionsecops.com</p>
     </div>
-    <form id="f" novalidate>
-      <label for="fn">Your name<input id="fn" name="name" autocomplete="name" required></label>
-      <label for="fe">Work email<input id="fe" name="email" type="email" autocomplete="email" required></label>
-      <label for="fc">Company<input id="fc" name="company" autocomplete="organization"></label>
-      <label for="fm">How can we help?<textarea id="fm" name="message" required></textarea></label>
-      <button type="submit">Prepare my email</button>
-      <p class="note" id="fs" role="status">This opens your email app with the message filled in. Nothing is sent until you send it.</p>
-    </form>
+    <div class="req">
+      <h3>Request a security assessment</h3>
+      <ol class="next">
+        <li><b>Tell us about your business</b> in a short form, about two minutes.</li>
+        <li><b>We reply from contact@bastionsecops.com</b> to agree on scope and timing.</li>
+        <li><b>You get a plain-language report</b> with what to fix first.</li>
+      </ol>
+      <a class="btn main big" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=kMTOA_LEZU-BU6x_OXehIqR6wod40AhNkO2_VqFkwfBUQVc1Rlg5S1BRUTBFV0dZN1ZPWFEwVUdBVC4u" target="_blank" rel="noopener">Request a security assessment &rarr;</a>
+      <p class="note">Opens a secure Microsoft form in a new tab. Please don't include passwords or other sensitive information.</p>
+    </div>
   </div>
 </section>
 
@@ -294,17 +296,6 @@ document.getElementById('rules').innerHTML = rules.map(r => '<li><b>'+r[0]+'</b>
 
 document.getElementById('yr').textContent = new Date().getFullYear();
 
-const f = document.getElementById('f'), fs = document.getElementById('fs');
-f.addEventListener('submit', e => {
-  e.preventDefault();
-  if (!f.reportValidity()) return;
-  const to = document.getElementById('addr').textContent.trim();
-  const v = id => document.getElementById(id).value.trim();
-  const body = 'Name: '+v('fn')+'\nEmail: '+v('fe')+'\nCompany: '+v('fc')+'\n\n'+v('fm');
-  const href = 'mailto:'+to+'?subject='+encodeURIComponent('Security assessment request')+'&body='+encodeURIComponent(body);
-  window.location.href = href;
-  fs.textContent = 'Your email app should open with the message filled in. If it does not, email us at '+to+'.';
-});
 }
 
 (function(){
