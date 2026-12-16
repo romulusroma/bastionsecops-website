@@ -171,7 +171,7 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 #about{background:var(--deep)}
 .founder{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap;margin-top:24px}
 .mono{flex:none;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:var(--panel);border:2px solid var(--silver);font-family:Michroma,sans-serif;font-size:26px;color:var(--silver)}
-.founder div{flex:1 1 320px}
+.founder > div:not(.mono){flex:1 1 320px}
 .founder h3{font-size:24px}
 .founder .role{color:var(--blue);margin:4px 0 12px;font-weight:600}
 .founder p{color:var(--soft);margin:0 0 10px;max-width:68ch}
