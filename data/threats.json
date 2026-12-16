@@ -1,86 +1,757 @@
 {
- "updated": "2026-12-16T09:33:59Z",
- "source": "SANS Internet Storm Center (DShield): top 20 attacking /24 networks over the last three days; count = targets reporting scans",
+ "updated": "2026-12-16T09:45:35Z",
+ "window": "last 24 hours",
+ "source": "SANS Internet Storm Center (DShield) daily_sources; IP geolocation by DB-IP Lite (CC BY 4.0)",
  "items": [
   {
    "cc": "US",
-   "name": "HURRICANE",
-   "attacks": 357
+   "reports": 4937224,
+   "ips": 39429,
+   "samples": [
+    {
+     "ip": "23.94.68.19",
+     "port": 32412,
+     "service": "port 32412",
+     "reports": 34094
+    },
+    {
+     "ip": "75.80.73.68",
+     "port": 43028,
+     "service": "port 43028",
+     "reports": 26950
+    },
+    {
+     "ip": "89.187.171.241",
+     "port": 51413,
+     "service": "port 51413",
+     "reports": 25393
+    }
+   ]
   },
   {
-   "cc": "BG",
-   "name": "MAYAK",
-   "attacks": 339
+   "cc": "FR",
+   "reports": 1253037,
+   "ips": 2618,
+   "samples": [
+    {
+     "ip": "79.135.105.163",
+     "port": 51413,
+     "service": "port 51413",
+     "reports": 25162
+    },
+    {
+     "ip": "77.239.124.234",
+     "port": 22,
+     "service": "SSH",
+     "reports": 16424
+    },
+    {
+     "ip": "77.239.124.228",
+     "port": 22,
+     "service": "SSH",
+     "reports": 15041
+    }
+   ]
+  },
+  {
+   "cc": "DE",
+   "reports": 1069746,
+   "ips": 4791,
+   "samples": [
+    {
+     "ip": "204.76.203.40",
+     "port": 2222,
+     "service": "SSH",
+     "reports": 29736
+    },
+    {
+     "ip": "204.76.203.44",
+     "port": 14845,
+     "service": "port 14845",
+     "reports": 29420
+    },
+    {
+     "ip": "204.76.203.38",
+     "port": 8080,
+     "service": "web",
+     "reports": 29319
+    }
+   ]
   },
   {
    "cc": "NL",
-   "name": "AS49870-BV",
-   "attacks": 338
-  },
-  {
-   "cc": "US",
-   "name": "HURRICANE",
-   "attacks": 335
+   "reports": 1033121,
+   "ips": 3768,
+   "samples": [
+    {
+     "ip": "93.190.137.3",
+     "port": 443,
+     "service": "HTTPS",
+     "reports": 49767
+    },
+    {
+     "ip": "160.119.76.206",
+     "port": 5060,
+     "service": "port 5060",
+     "reports": 43931
+    },
+    {
+     "ip": "80.82.65.141",
+     "port": 21163,
+     "service": "port 21163",
+     "reports": 25412
+    }
+   ]
   },
   {
    "cc": "GB",
-   "name": "EAJ-GLOBAL",
-   "attacks": 327
+   "reports": 919865,
+   "ips": 6390,
+   "samples": [
+    {
+     "ip": "192.253.248.131",
+     "port": 8000,
+     "service": "web",
+     "reports": 21731
+    },
+    {
+     "ip": "45.141.233.137",
+     "port": 47443,
+     "service": "port 47443",
+     "reports": 16166
+    },
+    {
+     "ip": "46.33.11.253",
+     "port": 16043,
+     "service": "port 16043",
+     "reports": 15462
+    }
+   ]
+  },
+  {
+   "cc": "CA",
+   "reports": 786585,
+   "ips": 2630,
+   "samples": [
+    {
+     "ip": "104.193.135.222",
+     "port": 1375,
+     "service": "port 1375",
+     "reports": 13044
+    },
+    {
+     "ip": "85.217.149.61",
+     "port": 3078,
+     "service": "port 3078",
+     "reports": 12053
+    },
+    {
+     "ip": "85.217.149.56",
+     "port": 4616,
+     "service": "port 4616",
+     "reports": 11934
+    }
+   ]
+  },
+  {
+   "cc": "RU",
+   "reports": 702634,
+   "ips": 5971,
+   "samples": [
+    {
+     "ip": "5.166.154.227",
+     "port": 41956,
+     "service": "port 41956",
+     "reports": 27124
+    },
+    {
+     "ip": "93.100.93.150",
+     "port": 37559,
+     "service": "port 37559",
+     "reports": 21999
+    },
+    {
+     "ip": "109.237.15.227",
+     "port": 37087,
+     "service": "port 37087",
+     "reports": 21995
+    }
+   ]
+  },
+  {
+   "cc": "CN",
+   "reports": 541129,
+   "ips": 19809,
+   "samples": [
+    {
+     "ip": "112.45.88.143",
+     "port": 8888,
+     "service": "port 8888",
+     "reports": 85955
+    },
+    {
+     "ip": "115.49.200.22",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 30980
+    },
+    {
+     "ip": "182.117.40.33",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 24504
+    }
+   ]
+  },
+  {
+   "cc": "PK",
+   "reports": 389654,
+   "ips": 3196,
+   "samples": [
+    {
+     "ip": "153.117.9.150",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 45773
+    },
+    {
+     "ip": "160.30.109.29",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 42647
+    },
+    {
+     "ip": "202.47.50.10",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 39819
+    }
+   ]
+  },
+  {
+   "cc": "SG",
+   "reports": 313285,
+   "ips": 1864,
+   "samples": [
+    {
+     "ip": "116.86.18.149",
+     "port": 39994,
+     "service": "port 39994",
+     "reports": 29270
+    },
+    {
+     "ip": "132.147.118.156",
+     "port": 44853,
+     "service": "port 44853",
+     "reports": 10617
+    },
+    {
+     "ip": "14.100.52.172",
+     "port": 37388,
+     "service": "port 37388",
+     "reports": 7513
+    }
+   ]
+  },
+  {
+   "cc": "HK",
+   "reports": 276465,
+   "ips": 1708,
+   "samples": [
+    {
+     "ip": "45.249.244.185",
+     "port": 22,
+     "service": "SSH",
+     "reports": 101175
+    },
+    {
+     "ip": "5.187.38.30",
+     "port": 34567,
+     "service": "DVR cameras",
+     "reports": 19535
+    },
+    {
+     "ip": "172.110.223.179",
+     "port": 5060,
+     "service": "port 5060",
+     "reports": 16885
+    }
+   ]
+  },
+  {
+   "cc": "IT",
+   "reports": 252451,
+   "ips": 1032,
+   "samples": [
+    {
+     "ip": "81.56.109.67",
+     "port": 36803,
+     "service": "port 36803",
+     "reports": 15114
+    },
+    {
+     "ip": "101.57.42.79",
+     "port": 49654,
+     "service": "port 49654",
+     "reports": 13389
+    },
+    {
+     "ip": "81.56.63.168",
+     "port": 55603,
+     "service": "port 55603",
+     "reports": 11871
+    }
+   ]
+  },
+  {
+   "cc": "BG",
+   "reports": 232489,
+   "ips": 542,
+   "samples": [
+    {
+     "ip": "79.124.59.130",
+     "port": 20147,
+     "service": "port 20147",
+     "reports": 30312
+    },
+    {
+     "ip": "78.128.114.166",
+     "port": 6361,
+     "service": "port 6361",
+     "reports": 11495
+    },
+    {
+     "ip": "94.26.68.184",
+     "port": 3389,
+     "service": "Remote Desktop",
+     "reports": 11037
+    }
+   ]
+  },
+  {
+   "cc": "AD",
+   "reports": 213736,
+   "ips": 94,
+   "samples": [
+    {
+     "ip": "193.47.62.168",
+     "port": 7547,
+     "service": "port 7547",
+     "reports": 30370
+    },
+    {
+     "ip": "93.123.109.204",
+     "port": 3389,
+     "service": "Remote Desktop",
+     "reports": 8692
+    },
+    {
+     "ip": "193.47.62.69",
+     "port": 22,
+     "service": "SSH",
+     "reports": 8618
+    }
+   ]
+  },
+  {
+   "cc": "BE",
+   "reports": 210559,
+   "ips": 730,
+   "samples": [
+    {
+     "ip": "35.206.189.197",
+     "port": 5902,
+     "service": "port 5902",
+     "reports": 1518
+    },
+    {
+     "ip": "35.210.93.49",
+     "port": 4782,
+     "service": "port 4782",
+     "reports": 1434
+    },
+    {
+     "ip": "35.210.248.206",
+     "port": 9090,
+     "service": "port 9090",
+     "reports": 1433
+    }
+   ]
   },
   {
    "cc": "IR",
-   "name": "RASANA",
-   "attacks": 325
+   "reports": 179628,
+   "ips": 3353,
+   "samples": [
+    {
+     "ip": "188.210.130.117",
+     "port": 39213,
+     "service": "port 39213",
+     "reports": 16500
+    },
+    {
+     "ip": "5.202.161.45",
+     "port": 4283,
+     "service": "port 4283",
+     "reports": 15992
+    },
+    {
+     "ip": "46.34.172.73",
+     "port": 36058,
+     "service": "port 36058",
+     "reports": 11000
+    }
+   ]
   },
   {
-   "cc": "GB",
-   "name": "INTERNET-MEASUREMENT",
-   "attacks": 320
+   "cc": "ID",
+   "reports": 175805,
+   "ips": 1402,
+   "samples": [
+    {
+     "ip": "103.114.76.252",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 136714
+    },
+    {
+     "ip": "36.89.62.181",
+     "port": 137,
+     "service": "port 137",
+     "reports": 1529
+    },
+    {
+     "ip": "202.169.231.90",
+     "port": 2222,
+     "service": "SSH",
+     "reports": 1457
+    }
+   ]
   },
   {
-   "cc": "US",
-   "name": "OMNIS",
-   "attacks": 318
+   "cc": "ES",
+   "reports": 170302,
+   "ips": 3129,
+   "samples": [
+    {
+     "ip": "185.5.236.171",
+     "port": 22,
+     "service": "SSH",
+     "reports": 121869
+    },
+    {
+     "ip": "79.108.120.73",
+     "port": 32062,
+     "service": "port 32062",
+     "reports": 10675
+    },
+    {
+     "ip": "159.26.107.7",
+     "port": 51413,
+     "service": "port 51413",
+     "reports": 7729
+    }
+   ]
   },
   {
-   "cc": "GB",
-   "name": "CLOUVIDER Clouvider - Global ASN",
-   "attacks": 318
+   "cc": "DK",
+   "reports": 166671,
+   "ips": 188,
+   "samples": [
+    {
+     "ip": "192.38.87.227",
+     "port": 137,
+     "service": "port 137",
+     "reports": 59302
+    },
+    {
+     "ip": "77.241.128.120",
+     "port": 41641,
+     "service": "port 41641",
+     "reports": 39744
+    },
+    {
+     "ip": "192.38.87.191",
+     "port": 137,
+     "service": "port 137",
+     "reports": 34140
+    }
+   ]
   },
   {
-   "cc": "US",
-   "name": "GTT-BACKBONE GTT",
-   "attacks": 317
+   "cc": "PL",
+   "reports": 146315,
+   "ips": 1271,
+   "samples": [
+    {
+     "ip": "83.168.105.12",
+     "port": 81,
+     "service": "web",
+     "reports": 8242
+    },
+    {
+     "ip": "185.208.164.53",
+     "port": 443,
+     "service": "HTTPS",
+     "reports": 3362
+    },
+    {
+     "ip": "193.70.125.118",
+     "port": 0,
+     "service": "port 0",
+     "reports": 2839
+    }
+   ]
   },
   {
-   "cc": "US",
-   "name": "CENSYS-ARIN-02",
-   "attacks": 317
-  },
-  {
-   "cc": "US",
-   "name": "ASN-QUADRANET-GLOBAL",
-   "attacks": 317
+   "cc": "VN",
+   "reports": 141851,
+   "ips": 4103,
+   "samples": [
+    {
+     "ip": "103.153.68.126",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 71451
+    },
+    {
+     "ip": "42.1.65.139",
+     "port": 22,
+     "service": "SSH",
+     "reports": 11989
+    },
+    {
+     "ip": "210.86.226.51",
+     "port": 2222,
+     "service": "SSH",
+     "reports": 2359
+    }
+   ]
   },
   {
    "cc": "BR",
-   "name": "V tal",
-   "attacks": 317
+   "reports": 125458,
+   "ips": 5259,
+   "samples": [
+    {
+     "ip": "177.129.99.94",
+     "port": 5150,
+     "service": "port 5150",
+     "reports": 21117
+    },
+    {
+     "ip": "170.231.96.37",
+     "port": 87,
+     "service": "port 87",
+     "reports": 9095
+    },
+    {
+     "ip": "187.39.85.201",
+     "port": 5150,
+     "service": "port 5150",
+     "reports": 7956
+    }
+   ]
   },
   {
-   "cc": "US",
-   "name": "GOOGLE-2",
-   "attacks": 316
+   "cc": "IN",
+   "reports": 115795,
+   "ips": 3259,
+   "samples": [
+    {
+     "ip": "223.178.212.188",
+     "port": 41064,
+     "service": "port 41064",
+     "reports": 16485
+    },
+    {
+     "ip": "143.244.141.16",
+     "port": 507,
+     "service": "port 507",
+     "reports": 13263
+    },
+    {
+     "ip": "59.89.31.14",
+     "port": 35052,
+     "service": "port 35052",
+     "reports": 9132
+    }
+   ]
   },
   {
-   "cc": "US",
-   "name": "GOOGLE-CLOUD-PLATFORM",
-   "attacks": 316
+   "cc": "SC",
+   "reports": 104860,
+   "ips": 34,
+   "samples": [
+    {
+     "ip": "79.124.62.218",
+     "port": 40,
+     "service": "port 40",
+     "reports": 61308
+    },
+    {
+     "ip": "79.124.62.230",
+     "port": 3389,
+     "service": "Remote Desktop",
+     "reports": 14065
+    },
+    {
+     "ip": "79.124.62.134",
+     "port": 3389,
+     "service": "Remote Desktop",
+     "reports": 12767
+    }
+   ]
   },
   {
-   "cc": "GB",
-   "name": "PPTECHNOLOGY",
-   "attacks": 313
+   "cc": "CH",
+   "reports": 95570,
+   "ips": 729,
+   "samples": [
+    {
+     "ip": "179.43.133.154",
+     "port": 22,
+     "service": "SSH",
+     "reports": 23145
+    },
+    {
+     "ip": "62.169.136.53",
+     "port": 61235,
+     "service": "port 61235",
+     "reports": 9431
+    },
+    {
+     "ip": "179.43.139.58",
+     "port": 22,
+     "service": "SSH",
+     "reports": 9430
+    }
+   ]
+  },
+  {
+   "cc": "JP",
+   "reports": 80813,
+   "ips": 1961,
+   "samples": [
+    {
+     "ip": "133.36.50.49",
+     "port": 138,
+     "service": "port 138",
+     "reports": 10256
+    },
+    {
+     "ip": "133.36.50.42",
+     "port": 138,
+     "service": "port 138",
+     "reports": 4555
+    },
+    {
+     "ip": "133.36.50.124",
+     "port": 520,
+     "service": "port 520",
+     "reports": 4315
+    }
+   ]
+  },
+  {
+   "cc": "IL",
+   "reports": 76196,
+   "ips": 326,
+   "samples": [
+    {
+     "ip": "77.91.71.83",
+     "port": 39024,
+     "service": "port 39024",
+     "reports": 25466
+    },
+    {
+     "ip": "77.91.71.82",
+     "port": 3362,
+     "service": "port 3362",
+     "reports": 25224
+    },
+    {
+     "ip": "77.91.71.36",
+     "port": 3389,
+     "service": "Remote Desktop",
+     "reports": 12412
+    }
+   ]
+  },
+  {
+   "cc": "KR",
+   "reports": 73392,
+   "ips": 3019,
+   "samples": [
+    {
+     "ip": "3.38.65.100",
+     "port": 443,
+     "service": "HTTPS",
+     "reports": 7995
+    },
+    {
+     "ip": "218.38.57.227",
+     "port": 43,
+     "service": "port 43",
+     "reports": 7924
+    },
+    {
+     "ip": "104.28.157.148",
+     "port": 16881,
+     "service": "port 16881",
+     "reports": 2511
+    }
+   ]
+  },
+  {
+   "cc": "SE",
+   "reports": 68419,
+   "ips": 1051,
+   "samples": [
+    {
+     "ip": "217.210.235.73",
+     "port": 43683,
+     "service": "port 43683",
+     "reports": 12114
+    },
+    {
+     "ip": "46.246.96.73",
+     "port": 95,
+     "service": "port 95",
+     "reports": 11693
+    },
+    {
+     "ip": "217.217.228.111",
+     "port": 9220,
+     "service": "port 9220",
+     "reports": 5906
+    }
+   ]
+  },
+  {
+   "cc": "AU",
+   "reports": 57375,
+   "ips": 968,
+   "samples": [
+    {
+     "ip": "220.245.7.46",
+     "port": 80,
+     "service": "web",
+     "reports": 22474
+    },
+    {
+     "ip": "170.64.140.148",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 4044
+    },
+    {
+     "ip": "139.99.187.247",
+     "port": 0,
+     "service": "port 0",
+     "reports": 2838
+    }
+   ]
   }
  ]
 }
