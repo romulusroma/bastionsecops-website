@@ -127,7 +127,8 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 .soc-title .big b{color:var(--blue);font-weight:400}
 .soc-title .big i{font-style:normal;color:var(--blue);text-shadow:0 0 30px rgba(42,176,255,.65)}
 .soc-title .word{font-family:Saira,sans-serif;font-weight:700;font-size:clamp(28px,4vw,40px);color:var(--silver)}
-.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:1000px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #soc .lead{max-width:80ch}
 @media(max-width:620px){.flow{grid-template-columns:minmax(0,1fr)}}
 .flow div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
@@ -172,7 +173,8 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
       <div class="flow">
         <div><h3><span>01</span>Detect</h3><p>Detection rules run nonstop across sign-ins, endpoints, email and network logs, mapped to MITRE ATT&amp;CK.</p></div>
         <div><h3><span>02</span>Investigate</h3><p>AI agents gather the evidence in seconds, and an analyst confirms what happened, how far it reached and what is at risk, so you never chase false alarms.</p></div>
-        <div><h3><span>03</span>Respond</h3><p>We contain the threat: disable the stolen account, isolate the device, block the attacker, then report in plain language.</p></div>
+        <div><h3><span>03</span>Respond</h3><p>AI-driven automation blocks known attacks in seconds: it blocks the attacker, disables a stolen account or isolates a device. An analyst approves bigger moves and reports in plain language.</p></div>
+        <div><h3><span>04</span>Adapt</h3><p>Threat intelligence keeps the defenses current: new attacker networks, tactics and lessons from every incident feed back into detection rules, blocklists and your settings.</p></div>
       </div>
     </div>
   </div>
