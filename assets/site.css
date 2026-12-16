@@ -138,3 +138,13 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--soft);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 footer b{font-family:Saira,sans-serif;font-weight:800;letter-spacing:.06em;color:var(--silver)}
+
+/* privacy page */
+.legal .wrap{max-width:780px}
+.legal h1{font-size:clamp(32px,5vw,48px);font-weight:700;margin:.2em 0 .3em}
+.legal h2{font-size:22px;margin:1.6em 0 .4em;color:var(--silver)}
+.legal p,.legal li{color:var(--soft);line-height:1.65;font-size:17px}
+.legal ul{padding-left:1.2em}
+.legal .upd{font-size:14px}
+.legal .back{margin-top:2.4em}
+footer a,.req .note a{color:var(--glow)}
