@@ -376,10 +376,10 @@ document.getElementById('yr').textContent = new Date().getFullYear();
     if(rows.length<3)throw 0;
     events=rows.map(function(it,n){
       var c=CC[it.cc];
-      return [it.attacks.toLocaleString('en-US')+' attacks',it.cc,c[2],bearing(c[0],c[1]),it.name?('network '+it.name):'network','seen by SANS sensors','#'+(n+1)];
+      return [it.attacks.toLocaleString('en-US')+' targets scanned',it.cc,c[2],bearing(c[0],c[1]),it.name?('network '+it.name):'network','reported to SANS','#'+(n+1)];
     });
     var upd=new Date(d.updated);
-    note.innerHTML='<span class="livetag">LIVE</span> Most active attacking networks right now, from <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS Internet Storm Center</a> data, updated hourly (last update '+upd.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit'})+' ET). Radar: direction of each origin from the US East Coast, north at the top.';
+    note.innerHTML='<span class="livetag">LIVE</span> Top attacking networks over the last three days, from <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS Internet Storm Center</a> data, updated hourly (last update '+upd.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit'})+' ET). Radar: direction of each origin from the US East Coast, north at the top.';
     start();
   }).catch(function(){start();});
 })();

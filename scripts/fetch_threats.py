@@ -18,26 +18,20 @@ def main():
     with urllib.request.urlopen(req, timeout=60) as r:
         text = r.read().decode("utf-8", "replace")
 
-    header, items = None, []
+    # Columns (tab delimited, documented in the file's comments):
+    # start, end, subnet size, targets reporting scans, network name, country, email
+    items = []
     for line in text.splitlines():
         if not line.strip() or line.startswith("#"):
             continue
         cols = [c.strip() for c in line.split("\t")]
-        if header is None and any(c.lower() == "attacks" for c in cols):
-            header = [c.lower() for c in cols]
+        if len(cols) < 6 or not cols[3].replace(",", "").isdigit():
             continue
-        if header is None:
+        targets = int(cols[3].replace(",", ""))
+        cc = cols[5].upper()[:2]
+        if len(cc) != 2 or targets <= 0:
             continue
-        row = dict(zip(header, cols))
-        try:
-            attacks = int(row.get("attacks", "0").replace(",", ""))
-        except ValueError:
-            continue
-        cc = (row.get("country") or "").upper()[:2]
-        name = (row.get("name") or "").strip()
-        if not cc or attacks <= 0:
-            continue
-        items.append({"cc": cc, "name": name[:60], "attacks": attacks})
+        items.append({"cc": cc, "name": cols[4][:60], "attacks": targets})
 
     if not items:
         print("No rows parsed; keeping the previous file.", file=sys.stderr)
@@ -47,7 +41,7 @@ def main():
     items.sort(key=lambda i: i["attacks"], reverse=True)
     out = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "source": "SANS Internet Storm Center (DShield): most active attacking networks",
+        "source": "SANS Internet Storm Center (DShield): top 20 attacking /24 networks over the last three days; count = targets reporting scans",
         "items": items[:20],
     }
     with open("data/threats.json", "w") as f:
