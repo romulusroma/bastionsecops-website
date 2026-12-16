@@ -370,6 +370,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   var feed=document.getElementById('feed'),radar=document.getElementById('radar'),i=0;
   function add(){
     var e=events[i++%events.length];
+    if(e[7]&&e[7].length){var sm=e[7][Math.floor(Math.random()*e[7].length)];e=e.slice();e[4]=sm.ip+' &rarr; '+sm.service;}
     var li=document.createElement('li');
     var t=fmt.format(new Date()).slice(0,5);
     li.innerHTML='<span>'+(e[6]||t)+'</span><span><b>'+e[0]+'</b> &rarr; <em>'+e[5]+'</em><small><span class="cc">'+e[1]+'</span>'+e[2]+' <span class="to">'+(e[6]?'&middot;':'&rarr;')+'</span> '+e[4]+'</small></span>';
@@ -392,12 +393,12 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   fetch(DATA,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
     var rows=(d.items||[]).filter(function(it){return CC[it.cc];});
     if(rows.length<3)throw 0;
-    events=rows.map(function(it,n){
-      var c=CC[it.cc];
-      return [it.attacks.toLocaleString('en-US')+' targets scanned',it.cc,c[2],[c[0],c[1]],it.name?('network '+it.name):'network','reported to SANS','#'+(n+1)];
+    events=rows.slice(0,15).map(function(it,n){
+      var c=CC[it.cc],smp=(it.samples||[])[0]||{ip:'',service:''};
+      return [it.reports.toLocaleString('en-US')+' attacks',it.cc,c[2],[c[0],c[1]],(smp.ip?smp.ip+' &rarr; '+smp.service:''),'from '+it.ips.toLocaleString('en-US')+' IPs','#'+(n+1),it.samples||[]];
     });
     var upd=new Date(d.updated);
-    note.innerHTML='<span class="livetag">LIVE</span> Source: <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS Internet Storm Center</a> &middot; updated '+upd.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit'})+' ET';
+    note.innerHTML='<span class="livetag">LIVE</span> Last 24 h &middot; data: <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS ISC</a> &middot; IP location: <a href="https://db-ip.com" target="_blank" rel="noopener">DB-IP</a> &middot; updated '+upd.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit'})+' ET';
     start();
   }).catch(function(){note.innerHTML='Live threat feed is reconnecting. Data: <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS Internet Storm Center</a>.';});
 })();
