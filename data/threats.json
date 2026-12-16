@@ -1,0 +1,86 @@
+{
+ "updated": "2026-12-16T09:33:59Z",
+ "source": "SANS Internet Storm Center (DShield): top 20 attacking /24 networks over the last three days; count = targets reporting scans",
+ "items": [
+  {
+   "cc": "US",
+   "name": "HURRICANE",
+   "attacks": 357
+  },
+  {
+   "cc": "BG",
+   "name": "MAYAK",
+   "attacks": 339
+  },
+  {
+   "cc": "NL",
+   "name": "AS49870-BV",
+   "attacks": 338
+  },
+  {
+   "cc": "US",
+   "name": "HURRICANE",
+   "attacks": 335
+  },
+  {
+   "cc": "GB",
+   "name": "EAJ-GLOBAL",
+   "attacks": 327
+  },
+  {
+   "cc": "IR",
+   "name": "RASANA",
+   "attacks": 325
+  },
+  {
+   "cc": "GB",
+   "name": "INTERNET-MEASUREMENT",
+   "attacks": 320
+  },
+  {
+   "cc": "US",
+   "name": "OMNIS",
+   "attacks": 318
+  },
+  {
+   "cc": "GB",
+   "name": "CLOUVIDER Clouvider - Global ASN",
+   "attacks": 318
+  },
+  {
+   "cc": "US",
+   "name": "GTT-BACKBONE GTT",
+   "attacks": 317
+  },
+  {
+   "cc": "US",
+   "name": "CENSYS-ARIN-02",
+   "attacks": 317
+  },
+  {
+   "cc": "US",
+   "name": "ASN-QUADRANET-GLOBAL",
+   "attacks": 317
+  },
+  {
+   "cc": "BR",
+   "name": "V tal",
+   "attacks": 317
+  },
+  {
+   "cc": "US",
+   "name": "GOOGLE-2",
+   "attacks": 316
+  },
+  {
+   "cc": "US",
+   "name": "GOOGLE-CLOUD-PLATFORM",
+   "attacks": 316
+  },
+  {
+   "cc": "GB",
+   "name": "PPTECHNOLOGY",
+   "attacks": 313
+  }
+ ]
+}
