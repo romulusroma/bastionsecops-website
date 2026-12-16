@@ -5,6 +5,7 @@ Data: SANS Technology Institute, Internet Storm Center, https://isc.sans.edu
 Terms: attribution required, no resale, fetch at most once an hour.
 """
 import json
+import os
 import sys
 import urllib.request
 from datetime import datetime, timezone
@@ -44,6 +45,7 @@ def main():
         "source": "SANS Internet Storm Center (DShield): top 20 attacking /24 networks over the last three days; count = targets reporting scans",
         "items": items[:20],
     }
+    os.makedirs("data", exist_ok=True)
     with open("data/threats.json", "w") as f:
         json.dump(out, f, indent=1)
     print(f"Saved {len(out['items'])} networks.")
