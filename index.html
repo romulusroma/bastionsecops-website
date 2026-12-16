@@ -62,7 +62,9 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 .hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 70% 110%,#0b3a7a 0%,#071a3a 38%,var(--bg) 70%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .hero.band{padding-top:clamp(32px,4vw,64px)}
-.hero h1{font-size:clamp(36px,5.2vw,58px);font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(32px,3.5vw,52px);font-weight:700;margin-bottom:18px}
+.hero h1 span{display:block;white-space:nowrap}
+@media(max-width:820px){.hero h1 span{display:inline;white-space:normal}}
 .tag{font-family:Michroma,Saira,sans-serif;color:var(--silver);font-size:clamp(14px,1.6vw,18px);margin:14px 0 18px}
 .tag b{color:var(--blue);font-weight:400}
 .hero .lead{margin:0 0 28px}
@@ -85,7 +87,7 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 <section class="band hero" id="top">
   <div class="wrap">
     <div>
-      <h1>Managed Cybersecurity for growing businesses</h1>
+      <h1><span class="l1">Managed Cybersecurity</span> <span class="l2">for growing businesses</span></h1>
       <p class="lead">Bastion SecOps protects your people, devices and cloud with identity security, endpoint detection, vulnerability management, tested backups and security training, built on the Microsoft security platform you may already own.</p>
       <div class="acts">
         <a class="btn main" href="#contact">Book a security assessment</a>
@@ -101,7 +103,7 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
       <div class="bar"><span class="live"><i></i>SOC ONLINE</span><span>Eastern Time <span id="clock">--:--:--</span></span></div>
       <div class="radar" id="radar" aria-hidden="true"><div class="sweep"></div><img src="assets/shield.png" width="140" height="118" alt=""></div>
       <ul class="feed" id="feed" aria-live="off"></ul>
-      <p class="feed-note">Example detections, shown to illustrate how the SOC works. Radar: direction of the attack origin, north at the top.</p>
+      <p class="feed-note"><span class="livetag">LIVE</span> Loading live threat data&hellip;</p>
     </div>
   </div>
 </section>
@@ -329,19 +331,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   function tick(){clock.textContent=fmt.format(new Date());}
   tick();setInterval(tick,1000);
   var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // [detection, origin code, origin, bearing from the US East Coast in degrees (0 = north), target, action]
-  var events=[
-    ['Password spray','RU','Russia',30,'Microsoft 365 sign-in','sources blocked'],
-    ['Impossible-travel sign-in','BR','Brazil',160,'Entra ID user account','session revoked'],
-    ['Malicious link clicked','NL','Netherlands (VPS)',50,'Exchange Online mailbox','URL blocked, mailbox cleaned'],
-    ['Ransomware behavior','CN','China',345,'File server','device isolated'],
-    ['RDP brute force','VN','Vietnam',350,'Office firewall','IP blocked'],
-    ['New admin role assigned','US','United States',255,'Entra ID roles','verified with owner'],
-    ['MFA fatigue push attempts','NG','Nigeria',105,'Authenticator app','account locked, user called'],
-    ['Inbox forwarding to outside','US','United States',230,'Exchange Online','rule removed'],
-    ['Port scan','IN','India',20,'Public IP range','blocked at firewall'],
-    ['Phishing kit login page','DE','Germany',55,'Microsoft 365 sign-in','domain reported, users warned']
-  ];
+  var events=[];
   var feed=document.getElementById('feed'),radar=document.getElementById('radar'),i=0;
   function add(){
     var e=events[i++%events.length];
@@ -379,9 +369,9 @@ document.getElementById('yr').textContent = new Date().getFullYear();
       return [it.attacks.toLocaleString('en-US')+' targets scanned',it.cc,c[2],bearing(c[0],c[1]),it.name?('network '+it.name):'network','reported to SANS','#'+(n+1)];
     });
     var upd=new Date(d.updated);
-    note.innerHTML='<span class="livetag">LIVE</span> Top attacking networks over the last three days, from <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS Internet Storm Center</a> data, updated hourly (last update '+upd.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit'})+' ET). Radar: direction of each origin from the US East Coast, north at the top.';
+    note.innerHTML='<span class="livetag">LIVE</span> Source: <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS Internet Storm Center</a> &middot; updated '+upd.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'2-digit',minute:'2-digit'})+' ET';
     start();
-  }).catch(function(){start();});
+  }).catch(function(){note.innerHTML='Live threat feed is reconnecting. Data: <a href="https://isc.sans.edu" target="_blank" rel="noopener">SANS Internet Storm Center</a>.';});
 })();
 </script>
 </body>
