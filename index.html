@@ -27,12 +27,14 @@ a{color:var(--glow)}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lsh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f7fb"/><stop offset=".5" stop-color="#aeb9ca"/><stop offset="1" stop-color="#6c7a92"/></linearGradient><linearGradient id="lin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a4c9a"/><stop offset="1" stop-color="#06142e"/></linearGradient><linearGradient id="ltw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2f5fa"/><stop offset="1" stop-color="#8e9bb0"/></linearGradient><symbol id="logo" viewBox="40 70 440 370"><path d="M260 92 400 142v110c0 84-58 140-140 168-82-28-140-84-140-168V142Z" fill="url(#lsh)"/><path d="M260 116 378 158v94c0 70-48 118-118 144-70-26-118-74-118-144v-94Z" fill="url(#lin)"/><path d="M222 360V232h-14v-40h22v18h14v-18h32v18h14v-18h22v40h-14v128Z" fill="url(#ltw)"/><path d="M260 192h32v18h14v-18h22v40h-14v128h-54Z" fill="#000" opacity=".16"/><path d="M66 318 Q170 392 340 306 Q430 260 462 214" fill="none" stroke="#2ab0ff" stroke-width="16" stroke-linecap="round"/></symbol></defs></svg>
 
 <style>
 header{position:sticky;top:0;z-index:5;background:rgba(5,11,24,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px)}
 .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:Michroma,Saira,sans-serif;font-size:15px}
 .brand b{color:var(--blue);font-weight:400}
+.fpo{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.17em;margin:0 .02em}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav a{color:var(--soft);text-decoration:none;padding:10px 12px;border-radius:8px}
 nav a:hover{color:var(--ink);background:var(--panel)}
@@ -42,8 +44,8 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
 <header>
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Bastion SecOps home">
-      <svg width="30" height="34" viewBox="0 0 60 68" aria-hidden="true"><path d="M30 2 56 12v22c0 16-11 27-26 32C15 61 4 50 4 34V12Z" fill="#0e1d3d" stroke="#c9d3e0" stroke-width="3"/><path d="M20 50V28h-3v-8h5v4h4v-4h8v4h4v-4h5v8h-3v22Z" fill="#c9d3e0"/></svg>
-      <span>BASTION <b>SecOps</b></span>
+      <svg width="40" height="34" aria-hidden="true"><use href="#logo"/></svg>
+      <span aria-hidden="true">BASTION <b>Sec<svg class="fpo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="#06142e" stroke="#2ab0ff" stroke-width="1.8"/><g fill="none" stroke="#9fe0ff" stroke-width="1.15" stroke-linecap="round"><path d="M6.2 11.6c.7-3.4 3-5.6 5.8-5.6s5.1 2.2 5.8 5.6"/><path d="M7.9 15.4c-.2-3.6 1.4-6.6 4.1-6.6s4.3 3 4.1 6.6"/><path d="M10 17.6c-.3-3.6.3-6.2 2-6.2s2.3 2.6 2 6.2"/><path d="M12 13.6v4.8"/></g></svg>ps</b></span>
     </a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
@@ -180,7 +182,7 @@ nav a.cta{color:var(--ink);border:1px solid var(--blue)}
   <div class="wrap">
     <h2>Who is on guard</h2>
     <div class="founder">
-      <div class="mono" aria-hidden="true">RR</div>
+      <div class="mono" aria-hidden="true"><svg width="72" height="61"><use href="#logo"/></svg></div>
       <div>
         <h3>Romulus Roma</h3>
         <p class="role">Founder and CEO</p>
@@ -226,7 +228,7 @@ footer b{font-family:Michroma,sans-serif;font-weight:400;color:var(--silver)}
 </style>
 <footer>
   <div class="wrap">
-    <span><b>BASTION SecOps</b> &middot; Always on Guard&trade;</span>
+    <span><b class="wm" aria-label="Bastion SecOps">BASTION Sec<svg class="fpo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.6" fill="#06142e" stroke="#2ab0ff" stroke-width="1.8"/><g fill="none" stroke="#9fe0ff" stroke-width="1.15" stroke-linecap="round"><path d="M6.2 11.6c.7-3.4 3-5.6 5.8-5.6s5.1 2.2 5.8 5.6"/><path d="M7.9 15.4c-.2-3.6 1.4-6.6 4.1-6.6s4.3 3 4.1 6.6"/><path d="M10 17.6c-.3-3.6.3-6.2 2-6.2s2.3 2.6 2 6.2"/><path d="M12 13.6v4.8"/></g></svg>ps</b> &middot; Always on Guard&trade;</span>
     <span>&copy; <span id="yr">2026</span> Bastion SecOps. All rights reserved.</span>
   </div>
 </footer>
