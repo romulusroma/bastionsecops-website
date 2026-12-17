@@ -148,3 +148,25 @@ footer b{font-family:Saira,sans-serif;font-weight:800;letter-spacing:.06em;color
 .legal .upd{font-size:14px}
 .legal .back{margin-top:2.4em}
 footer a,.req .note a{color:var(--glow)}
+
+/* redesign: calmer hero, trust strip, grouped services */
+.trust{border-block:1px solid var(--line);background:linear-gradient(90deg,#06132b,#0a1f45 50%,#06132b);padding:22px max(5vw,16px)}
+.trust ul{max-width:1240px;margin:0 auto;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 32px;color:var(--soft);font-size:15.5px}
+.trust li{display:grid;grid-template-columns:22px 1fr;gap:10px}
+.trust li::before{content:"";width:18px;height:18px;margin-top:3px;border-radius:50%;background:radial-gradient(circle,#2ab0ff 0 35%,transparent 36%),rgba(42,176,255,.15);box-shadow:0 0 10px rgba(42,176,255,.4)}
+.trust b{color:var(--ink);font-weight:600}
+@media(max-width:900px){.trust ul{grid-template-columns:minmax(0,1fr)}}
+.grp{display:flex;flex-direction:column}
+.grp .gsub{color:var(--soft);margin:0 0 14px}
+.grp .names{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:7px;font-size:15px;color:var(--ink)}
+.grp .names li{padding-left:16px;position:relative}
+.grp .names li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.grp details{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}
+.grp summary{cursor:pointer;color:var(--glow);font-weight:600;font-size:15px;list-style:none}
+.grp summary::-webkit-details-marker{display:none}
+.grp summary::after{content:" +";}
+.grp details[open] summary::after{content:" \2212"}
+.grp h4{font-size:15.5px;margin:14px 0 4px;color:var(--ink)}
+.grp details p{font-size:14.5px;color:var(--soft);margin:0}
+#services .more{margin-top:22px;color:var(--soft)}
+#services .more a{color:var(--glow)}

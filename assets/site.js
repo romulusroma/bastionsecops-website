@@ -37,7 +37,14 @@ const svcs = [
   ['ir','Incident response','Hit by ransomware or a hacked mailbox? We contain it, find out how far it reached, recover your systems and write the report your insurer will ask for.'],
   ['more','Something else?','Security reviews, a one-off project or a question of your own. Tell us what you need, and we will find the right way to protect you.']
 ];
-document.getElementById('svcGrid').innerHTML = svcs.map(s => '<article class="svc">'+ico[s[0]]+'<h3>'+s[1]+'</h3><p>'+s[2]+'</p></article>').join('');
+const byKey = {}; svcs.forEach(s => byKey[s[0]] = s);
+const groups = [
+  ['zt','Protect','Lock the doors before anyone knocks.',['id','ept','mail','fw','cld']],
+  ['soc','Detect, respond and recover','Eyes on your systems day and night, and a way back when something breaks.',['soc','edr','ir','bak']],
+  ['sa','Test and assure','Find the weak spots before attackers do.',['sa','vul','ai']],
+  ['vciso','Advise and train','Leadership, policy and people who spot the scam.',['vciso','grc','trn']]
+];
+document.getElementById('svcGrid').innerHTML = groups.map(g => '<article class="svc grp">'+ico[g[0]]+'<h3>'+g[1]+'</h3><p class="gsub">'+g[2]+'</p><ul class="names">'+g[3].map(k => '<li>'+byKey[k][1]+'</li>').join('')+'</ul><details><summary>See what is included</summary>'+g[3].map(k => '<h4>'+byKey[k][1]+'</h4><p>'+byKey[k][2]+'</p>').join('')+'</details></article>').join('');
 
 const steps = [
   ['Assess','Review sign-ins, devices, backups and settings, and rank the risks.'],
