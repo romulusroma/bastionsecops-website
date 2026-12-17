@@ -48,7 +48,7 @@ const steps = [
 ];
 document.getElementById('steps').innerHTML = steps.map(s => '<li><h3>'+s[0]+'</h3><p>'+s[1]+'</p></li>').join('');
 
-const chips = ['Microsoft Entra ID','Intune','Defender XDR','Microsoft Sentinel','Defender for Identity','Azure Arc','Windows Server and Active Directory'];
+const chips = ['Microsoft Entra ID','Intune','Defender XDR','Microsoft Sentinel','Defender for Identity','Azure Arc','Windows Server and Active Directory','+ other leading platforms'];
 document.getElementById('chips').innerHTML = chips.map(c => '<li>'+c+'</li>').join('');
 
 const rules = [
