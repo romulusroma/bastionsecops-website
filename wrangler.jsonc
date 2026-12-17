@@ -1,0 +1,10 @@
+// Cloudflare Workers static-assets config for the Bastion SecOps website.
+// No server code: Cloudflare serves the files and applies the _headers file.
+{
+  "name": "bastionsecops-website",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
