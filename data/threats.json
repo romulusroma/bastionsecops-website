@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T07:31:36Z",
+ "updated": "2027-01-01T10:02:20Z",
  "window": "last 24 hours",
  "source": "SANS Internet Storm Center (DShield) daily_sources; IP geolocation by DB-IP Lite (CC BY 4.0)",
  "items": [
   {
    "cc": "US",
-   "reports": 3707395,
-   "ips": 34574,
+   "reports": 3676606,
+   "ips": 34205,
    "samples": [
     {
      "ip": "35.255.130.203",
@@ -30,8 +30,8 @@
   },
   {
    "cc": "NL",
-   "reports": 1836024,
-   "ips": 4589,
+   "reports": 1826079,
+   "ips": 4545,
    "samples": [
     {
      "ip": "138.226.239.54",
@@ -55,8 +55,8 @@
   },
   {
    "cc": "FR",
-   "reports": 1245203,
-   "ips": 2900,
+   "reports": 1248995,
+   "ips": 2869,
    "samples": [
     {
      "ip": "88.185.205.222",
@@ -79,34 +79,9 @@
    ]
   },
   {
-   "cc": "DE",
-   "reports": 1087370,
-   "ips": 5890,
-   "samples": [
-    {
-     "ip": "159.26.104.17",
-     "port": 16767,
-     "service": "port 16767",
-     "reports": 140032
-    },
-    {
-     "ip": "89.248.172.117",
-     "port": 443,
-     "service": "HTTPS",
-     "reports": 49655
-    },
-    {
-     "ip": "2.26.252.218",
-     "port": 2323,
-     "service": "Telnet",
-     "reports": 31438
-    }
-   ]
-  },
-  {
    "cc": "CA",
-   "reports": 1075122,
-   "ips": 12014,
+   "reports": 1130372,
+   "ips": 12453,
    "samples": [
     {
      "ip": "35.182.150.35",
@@ -129,8 +104,33 @@
    ]
   },
   {
+   "cc": "DE",
+   "reports": 1094700,
+   "ips": 5850,
+   "samples": [
+    {
+     "ip": "159.26.104.17",
+     "port": 16767,
+     "service": "port 16767",
+     "reports": 140032
+    },
+    {
+     "ip": "89.248.172.117",
+     "port": 443,
+     "service": "HTTPS",
+     "reports": 49655
+    },
+    {
+     "ip": "2.26.252.218",
+     "port": 2323,
+     "service": "Telnet",
+     "reports": 31438
+    }
+   ]
+  },
+  {
    "cc": "RU",
-   "reports": 695931,
+   "reports": 696080,
    "ips": 9403,
    "samples": [
     {
@@ -155,8 +155,8 @@
   },
   {
    "cc": "GB",
-   "reports": 681666,
-   "ips": 7503,
+   "reports": 658214,
+   "ips": 7401,
    "samples": [
     {
      "ip": "62.169.151.169",
@@ -180,8 +180,8 @@
   },
   {
    "cc": "KZ",
-   "reports": 609176,
-   "ips": 421,
+   "reports": 609197,
+   "ips": 423,
    "samples": [
     {
      "ip": "185.136.15.20",
@@ -205,8 +205,8 @@
   },
   {
    "cc": "CN",
-   "reports": 552773,
-   "ips": 20208,
+   "reports": 552699,
+   "ips": 20196,
    "samples": [
     {
      "ip": "123.132.165.111",
@@ -230,8 +230,8 @@
   },
   {
    "cc": "SG",
-   "reports": 432818,
-   "ips": 2993,
+   "reports": 434057,
+   "ips": 3028,
    "samples": [
     {
      "ip": "116.86.18.149",
@@ -255,8 +255,8 @@
   },
   {
    "cc": "PK",
-   "reports": 407313,
-   "ips": 3549,
+   "reports": 407301,
+   "ips": 3547,
    "samples": [
     {
      "ip": "202.47.52.27",
@@ -280,8 +280,8 @@
   },
   {
    "cc": "IL",
-   "reports": 387134,
-   "ips": 414,
+   "reports": 387077,
+   "ips": 394,
    "samples": [
     {
      "ip": "77.91.71.16",
@@ -330,8 +330,8 @@
   },
   {
    "cc": "AU",
-   "reports": 270553,
-   "ips": 1237,
+   "reports": 281900,
+   "ips": 1355,
    "samples": [
     {
      "ip": "180.149.228.76",
@@ -405,8 +405,8 @@
   },
   {
    "cc": "DK",
-   "reports": 174075,
-   "ips": 266,
+   "reports": 173869,
+   "ips": 263,
    "samples": [
     {
      "ip": "192.38.87.227",
@@ -430,8 +430,8 @@
   },
   {
    "cc": "IT",
-   "reports": 169503,
-   "ips": 1262,
+   "reports": 169532,
+   "ips": 1263,
    "samples": [
     {
      "ip": "79.40.148.47",
@@ -455,8 +455,8 @@
   },
   {
    "cc": "HK",
-   "reports": 149826,
-   "ips": 2005,
+   "reports": 149707,
+   "ips": 2004,
    "samples": [
     {
      "ip": "5.187.38.30",
@@ -480,8 +480,8 @@
   },
   {
    "cc": "CH",
-   "reports": 142101,
-   "ips": 916,
+   "reports": 139585,
+   "ips": 897,
    "samples": [
     {
      "ip": "138.199.20.11",
@@ -505,7 +505,7 @@
   },
   {
    "cc": "PL",
-   "reports": 138877,
+   "reports": 138912,
    "ips": 1336,
    "samples": [
     {
@@ -530,8 +530,8 @@
   },
   {
    "cc": "BR",
-   "reports": 123570,
-   "ips": 3791,
+   "reports": 108125,
+   "ips": 3785,
    "samples": [
     {
      "ip": "134.65.232.110",
@@ -540,23 +540,23 @@
      "reports": 11291
     },
     {
-     "ip": "104.28.198.244",
-     "port": 28890,
-     "service": "port 28890",
-     "reports": 8804
-    },
-    {
      "ip": "152.250.184.46",
      "port": 8000,
      "service": "web",
      "reports": 2733
+    },
+    {
+     "ip": "69.6.249.0",
+     "port": 23,
+     "service": "Telnet",
+     "reports": 2690
     }
    ]
   },
   {
    "cc": "IN",
-   "reports": 98748,
-   "ips": 4480,
+   "reports": 99096,
+   "ips": 4507,
    "samples": [
     {
      "ip": "161.248.163.42",
@@ -579,59 +579,9 @@
    ]
   },
   {
-   "cc": "JP",
-   "reports": 94477,
-   "ips": 2462,
-   "samples": [
-    {
-     "ip": "103.214.74.138",
-     "port": 22,
-     "service": "SSH",
-     "reports": 18035
-    },
-    {
-     "ip": "172.235.194.184",
-     "port": 9000,
-     "service": "port 9000",
-     "reports": 3031
-    },
-    {
-     "ip": "14.9.9.33",
-     "port": 47202,
-     "service": "port 47202",
-     "reports": 1725
-    }
-   ]
-  },
-  {
-   "cc": "BG",
-   "reports": 93830,
-   "ips": 500,
-   "samples": [
-    {
-     "ip": "94.26.68.98",
-     "port": 31415,
-     "service": "port 31415",
-     "reports": 8001
-    },
-    {
-     "ip": "79.124.59.130",
-     "port": 12001,
-     "service": "port 12001",
-     "reports": 7253
-    },
-    {
-     "ip": "79.124.59.78",
-     "port": 43707,
-     "service": "port 43707",
-     "reports": 6769
-    }
-   ]
-  },
-  {
    "cc": "FI",
-   "reports": 91060,
-   "ips": 512,
+   "reports": 95234,
+   "ips": 518,
    "samples": [
     {
      "ip": "185.77.216.42",
@@ -654,9 +604,34 @@
    ]
   },
   {
+   "cc": "BG",
+   "reports": 93960,
+   "ips": 508,
+   "samples": [
+    {
+     "ip": "94.26.68.98",
+     "port": 31415,
+     "service": "port 31415",
+     "reports": 8001
+    },
+    {
+     "ip": "79.124.59.130",
+     "port": 12001,
+     "service": "port 12001",
+     "reports": 7253
+    },
+    {
+     "ip": "79.124.59.78",
+     "port": 43707,
+     "service": "port 43707",
+     "reports": 6769
+    }
+   ]
+  },
+  {
    "cc": "ID",
-   "reports": 79414,
-   "ips": 1512,
+   "reports": 79352,
+   "ips": 1508,
    "samples": [
     {
      "ip": "163.223.227.36",
@@ -680,8 +655,8 @@
   },
   {
    "cc": "KR",
-   "reports": 78965,
-   "ips": 3393,
+   "reports": 79100,
+   "ips": 3411,
    "samples": [
     {
      "ip": "112.162.162.27",
@@ -704,9 +679,59 @@
    ]
   },
   {
+   "cc": "CZ",
+   "reports": 76827,
+   "ips": 399,
+   "samples": [
+    {
+     "ip": "103.214.74.138",
+     "port": 22,
+     "service": "SSH",
+     "reports": 18035
+    },
+    {
+     "ip": "152.233.16.170",
+     "port": 49543,
+     "service": "port 49543",
+     "reports": 14971
+    },
+    {
+     "ip": "77.236.206.184",
+     "port": 32480,
+     "service": "port 32480",
+     "reports": 6404
+    }
+   ]
+  },
+  {
+   "cc": "JP",
+   "reports": 73229,
+   "ips": 2435,
+   "samples": [
+    {
+     "ip": "172.235.194.184",
+     "port": 9000,
+     "service": "port 9000",
+     "reports": 3031
+    },
+    {
+     "ip": "14.9.9.33",
+     "port": 47202,
+     "service": "port 47202",
+     "reports": 1725
+    },
+    {
+     "ip": "142.248.136.231",
+     "port": 443,
+     "service": "HTTPS",
+     "reports": 1622
+    }
+   ]
+  },
+  {
    "cc": "SE",
-   "reports": 62822,
-   "ips": 1234,
+   "reports": 65859,
+   "ips": 1246,
    "samples": [
     {
      "ip": "217.217.245.80",
@@ -725,31 +750,6 @@
      "port": 2731,
      "service": "port 2731",
      "reports": 2491
-    }
-   ]
-  },
-  {
-   "cc": "SC",
-   "reports": 60358,
-   "ips": 26,
-   "samples": [
-    {
-     "ip": "79.124.62.218",
-     "port": 692,
-     "service": "port 692",
-     "reports": 17124
-    },
-    {
-     "ip": "79.124.62.230",
-     "port": 3389,
-     "service": "Remote Desktop",
-     "reports": 12463
-    },
-    {
-     "ip": "79.124.62.134",
-     "port": 3389,
-     "service": "Remote Desktop",
-     "reports": 11639
     }
    ]
   }
